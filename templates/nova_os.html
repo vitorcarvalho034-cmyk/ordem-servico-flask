@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nova OS</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body class="container mt-4">
+    <h2>Nova Ordem de Serviço</h2>
+    <form method="POST">
+        <input class="form-control mb-2" name="solicitante" placeholder="Solicitante" required>
+        <input class="form-control mb-2" name="departamento" placeholder="Departamento" required>
+        <input class="form-control mb-2" name="equipamento" placeholder="Equipamento" required>
+        <textarea class="form-control mb-2" name="problema" placeholder="Descrição do problema" required></textarea>
+        <select class="form-control mb-2" name="tipo">
+            <option>Preventiva</option>
+            <option>Corretiva</option>
+            <option>Urgente</option>
+        </select>
+        <input class="form-control mb-2" name="tecnico" placeholder="Técnico Responsável" required>
+        <button class="btn btn-success">Salvar</button>
+    </form>
+</body>
+</html>
